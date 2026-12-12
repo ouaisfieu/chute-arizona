@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="La chute de l’Arizona">
+  <rect width="64" height="64" rx="12" fill="#16325c"/>
+  <g transform="translate(32 30)">
+    <path d="M0 0 L-28 -6 L-28 -16 Z" fill="#f2a600"/>
+    <path d="M0 0 L-20 -22 L-12 -27 Z" fill="#ec4647"/>
+    <path d="M0 0 L-4 -29 L4 -29 Z" fill="#f2a600"/>
+    <path d="M0 0 L12 -27 L20 -22 Z" fill="#ec4647"/>
+    <path d="M0 0 L28 -16 L28 -6 Z" fill="#f2a600"/>
+  </g>
+  <path d="M32 18 l3.6 7.4 8.1 1.2 -5.9 5.7 1.4 8.1 -7.2 -3.8 -7.2 3.8 1.4 -8.1 -5.9 -5.7 8.1 -1.2z" fill="#c8753a" transform="rotate(24 32 30)"/>
+  <rect x="8" y="48" width="48" height="4" rx="2" fill="#ffffff" opacity="0.85"/>
+</svg>
