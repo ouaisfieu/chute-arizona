@@ -1,0 +1,472 @@
+{
+  "wiki-gov-en": {
+    "media": "Wikipedia (en)",
+    "date": "",
+    "titre": "De Wever government",
+    "url": "https://en.wikipedia.org/wiki/De_Wever_government",
+    "langue": "en",
+    "type": "encyclopédie"
+  },
+  "wiki-gov-fr": {
+    "media": "Wikipédia (fr)",
+    "date": "",
+    "titre": "Gouvernement De Wever",
+    "url": "https://fr.wikipedia.org/wiki/Gouvernement_De_Wever",
+    "langue": "fr",
+    "type": "encyclopédie"
+  },
+  "wiki-elections-2024": {
+    "media": "Wikipedia (en)",
+    "date": "",
+    "titre": "2024 Belgian federal election",
+    "url": "https://en.wikipedia.org/wiki/2024_Belgian_federal_election",
+    "langue": "en",
+    "type": "encyclopédie"
+  },
+  "wiki-formation-2010": {
+    "media": "Wikipedia (en)",
+    "date": "",
+    "titre": "2010–2011 Belgian government formation",
+    "url": "https://en.wikipedia.org/wiki/2010%E2%80%932011_Belgian_government_formation",
+    "langue": "en",
+    "type": "encyclopédie"
+  },
+  "businessam-dedecker-2025": {
+    "media": "Business AM",
+    "date": "2025-02-03",
+    "titre": "Jean-Marie Dedecker quitte le groupe N-VA à la Chambre pour mener l’opposition",
+    "url": "https://fr.businessam.be/jean-marie-dedecker-quitte-le-groupe-n-va-a-la-chambre-pour-mener-lopposition/",
+    "langue": "fr",
+    "type": "presse",
+    "note": "Date déduite de l’article de VRT NWS du 3 février 2025 sur le même sujet."
+  },
+  "bt-confiance-2025": {
+    "media": "The Brussels Times",
+    "date": "2025-02-07",
+    "titre": "De Wever government passes symbolic vote of confidence after marathon debates",
+    "url": "https://brusselstimes.com/1432812/de-wever-government-passes-symbolic-vote-of-confidence-after-marathon-debates",
+    "langue": "en",
+    "type": "presse"
+  },
+  "lalibre-vanpeel-2025": {
+    "media": "La Libre Belgique",
+    "date": "2025-04-26",
+    "titre": "Valerie Van Peel élue présidente de la N-VA avec 96,26 % des voix",
+    "url": "https://www.lalibre.be/belgique/politique-belge/2025/04/26/valerie-van-peel-elue-presidente-de-la-n-va-avec-9626-des-voix-YCAS7E6GARHLPELPHQABIFHDMY/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "fftf-accord-ete-2025": {
+    "media": "Forum for the Future (blog)",
+    "date": "",
+    "titre": "L’accord de l’été 2025 : une mue silencieuse mais consistante de notre État social",
+    "url": "https://blog.forumforthefuture.be/fr/article/laccord-de-lete-2025-une-mue-silencieuse-mais-consistante-de-notre-etat-social/27934",
+    "langue": "fr",
+    "type": "analyse"
+  },
+  "dh-degucht-2025": {
+    "media": "La DH (Belga)",
+    "date": "2025-10-17",
+    "titre": "Frédéric De Gucht est le nouveau président de l’Open Vld",
+    "url": "https://www.dhnet.be/dernieres-depeches/2025/10/17/frederic-de-gucht-est-le-nouveau-president-de-lopen-vld-XBM5ZGJNNBBFLHHK7XQECQWT44/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "pm-greve-2025": {
+    "media": "Paris Match Belgique",
+    "date": "2025-10-21",
+    "titre": "Bientôt trois jours de grève en Belgique : les syndicats annoncent une action d’ampleur en novembre",
+    "url": "https://www.parismatch.be/actualites/2025/10/21/bientot-trois-jours-de-greve-en-belgique-les-syndicats-annoncent-une-action-dampleur-en-novembre-SHRGNGYXBBAIHBO2Y7MUBF7J2Y/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "pm-50jours-2025": {
+    "media": "Paris Match Belgique",
+    "date": "2025-11-06",
+    "titre": "« Je ne prolongerai plus » : Bart De Wever s’exprime devant la Chambre après son entrevue avec le roi Philippe au sujet du budget fédéral",
+    "url": "https://www.parismatch.be/actualites/politique/2025/11/06/je-ne-prolongerai-plus-bart-de-wever-sexprime-devant-la-chambre-apres-son-entrevue-avec-le-roi-philippe-au-sujet-du-budget-federal-ZRYGHOS5PFFJZPAGCLDHY3CI5M/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "bt-noel-2025": {
+    "media": "The Brussels Times",
+    "date": "2025-11-06",
+    "titre": "Budget agreement by Christmas or De Wever will resign",
+    "url": "https://www.brusselstimes.com/belgium/1828215/budget-agreement-by-christmas-or-de-wever-will-resign",
+    "langue": "en",
+    "type": "presse"
+  },
+  "lavenir-accord-2025": {
+    "media": "L’Avenir",
+    "auteur": "Guillaume Barkhuysen",
+    "date": "2025-11-24",
+    "titre": "TVA, gaz, indexation… : êtes-vous concerné par ces 10 mesures emblématiques de l’accord budgétaire fédéral ?",
+    "url": "https://www.lavenir.net/actu/belgique/politique/2025/11/24/tva-gaz-indexation-etes-vous-concerne-par-ces-10-mesures-emblematiques-de-laccord-budgetaire-federal-QUYTMWTLAZFMDKQOHF47S7LUAE/",
+    "langue": "fr",
+    "type": "presse",
+    "acces": "partiellement réservé aux abonnés"
+  },
+  "lavenir-confiance-budget-2025": {
+    "media": "L’Avenir",
+    "date": "2025-11-28",
+    "titre": "Budget fédéral : la Chambre accorde sa confiance au gouvernement, majorité contre opposition",
+    "url": "https://www.lavenir.net/actu/belgique/2025/11/28/budget-federal-la-chambre-accorde-sa-confiance-au-gouvernement-majorite-contre-opposition-E3XI37XC5RHY7CU2JGF6LSZMP4/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "lalibre-anders-2026": {
+    "media": "La Libre Belgique",
+    "date": "2026-01-19",
+    "titre": "L’Open VLD change de nom et devient « Anders »",
+    "url": "https://www.lalibre.be/belgique/politique-belge/2026/01/19/lopen-vld-change-de-nom-et-devient-anders-OI4T6JSZGRE3XMZKGCBHKWYA7I/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "lalibre-10mds-2026": {
+    "media": "La Libre Belgique",
+    "auteur": "Frédéric Chardon",
+    "date": "2026-07-10",
+    "titre": "L’Arizona s’engage à réaliser 10 milliards d’euros d’effort budgétaire pour 2029",
+    "url": "https://www.lalibre.be/belgique/politique-belge/2026/07/10/larizona-sengage-a-realiser-10-milliards-deuros-deffort-budgetaire-pour-2029-G6Y4IT4PDVHCDKARKEUC4233W4/",
+    "langue": "fr",
+    "type": "presse",
+    "acces": "réservé aux abonnés (partie visible consultée)"
+  },
+  "21news-conclave-sept-2026": {
+    "media": "21News",
+    "auteur": "Demetrio Scagliola",
+    "date": "2026-09-22",
+    "titre": "Pourquoi le conclave budgétaire s’ouvre au pire moment pour la majorité Arizona… (Analyse)",
+    "url": "https://www.21news.be/pourquoi-le-conclave-budgetaire-souvre-au-pire-moment-pour-la-majorite-arizona-analyse/",
+    "langue": "fr",
+    "type": "analyse"
+  },
+  "lavenir-tva-2026": {
+    "media": "L’Avenir",
+    "auteur": "Guillaume Barkhuysen",
+    "date": "2026-10-15",
+    "titre": "Budget fédéral et abandon de la hausse de la TVA : les dessous du revirement de Bart De Wever et les risques pour l’Arizona",
+    "url": "https://www.lavenir.net/actu/belgique/politique/2026/10/15/budget-federal-et-abandon-de-la-hausse-de-la-tva-les-dessous-du-revirement-de-bart-de-wever-et-les-risques-pour-larizona-PCL4AXB4CBEATONVX37LIBE4SI/",
+    "langue": "fr",
+    "type": "analyse"
+  },
+  "pm-kern-oct-2026": {
+    "media": "Paris Match Belgique (Belga)",
+    "date": "2026-10-22",
+    "titre": "« Il a cramé la réunion » : le gouvernement n’est pas parvenu à un accord sur le budget fédéral",
+    "url": "https://www.parismatch.be/actualites/politique/2026/10/22/il-a-crame-la-reunion-le-gouvernement-nest-pas-parvenu-a-un-accord-sur-le-budget-federal-2HWKGYAVGZBUHOI3C77MJ233BE/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "lalibre-oct29-2026": {
+    "media": "La Libre Belgique",
+    "auteur": "Frédéric Chardon",
+    "date": "2026-10-29",
+    "titre": "Budget fédéral : l’Arizona proche d’un accord… ou de la crise",
+    "url": "https://www.lalibre.be/belgique/politique-belge/2026/10/29/budget-federal-larizona-proche-dun-accord-ou-de-la-crise-HEDOYTQB2NB7LIPFZZJDER4HO4/",
+    "langue": "fr",
+    "type": "analyse",
+    "acces": "réservé aux abonnés (partie visible consultée)"
+  },
+  "euronews-nov2-2026": {
+    "media": "Euronews",
+    "date": "2026-11-02",
+    "titre": "Belgique : le Premier ministre Bart De Wever remet sa démission au roi Philippe",
+    "url": "https://fr.euronews.com/2026/11/02/belgique-le-premier-ministre-bart-de-wever-remet-sa-demission-au-roi-philippe",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "rtbf-direct-nov-2026": {
+    "media": "RTBF",
+    "date": "2026-11-02",
+    "titre": "L’Arizona au pied du mur : la démission de Bart De Wever en suspens, le Roi entame ses entrevues ce mardi (direct)",
+    "url": "https://www.rtbf.be/article/direct-crise-dans-le-gouvernement-arizona-bart-de-wever-a-remis-sa-demission-au-roi-qui-reserve-sa-decision-et-convoque-les-presidents-de-parti-11809122",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "latintimes-nov-2026": {
+    "media": "Latin Times",
+    "date": "2026-11-04",
+    "titre": "Belgium’s five-party coalition collapses after failing to agree on €10 billion in budget savings",
+    "url": "https://www.latintimes.com/belgium-de-wever-resigns-coalition-budget-deadlock-600898",
+    "langue": "en",
+    "type": "presse"
+  },
+  "businessam-douziemes-2026": {
+    "media": "Business AM",
+    "date": "2026-11-05",
+    "titre": "De Wever reconnaît l’échec des négociations budgétaires : le gouvernement doit à nouveau recourir aux douzièmes provisoires",
+    "url": "https://fr.businessam.be/de-wever-reconnait-lechec-des-negociations-budgetaires-le-gouvernement-doit-a-nouveau-recourir-aux-douziemes-provisoires/",
+    "langue": "fr",
+    "type": "presse",
+    "acces": "réservé aux abonnés (chapeau consulté)"
+  },
+  "dh-refus-2026": {
+    "media": "La DH",
+    "date": "2026-11-06",
+    "titre": "Le Roi refuse la démission de Bart De Wever et donne rendez-vous aux négociateurs le 16 novembre",
+    "url": "https://www.dhnet.be/actu/belgique/2026/11/06/le-roi-refuse-la-demission-de-bart-de-wever-et-donne-rendez-vous-aux-negociateurs-le-16-novembre-R7TPVNMACJAQLLXFTQWS44RAPA/",
+    "langue": "fr",
+    "type": "presse",
+    "acces": "réservé aux abonnés (partie visible consultée)"
+  },
+  "lavenir-refus-2026": {
+    "media": "L’Avenir",
+    "date": "2026-11-06",
+    "titre": "Démission de Bart De Wever refusée et sursis de 10 jours pour le budget : ce qu’il faut retenir de ce vendredi à haute intensité politique",
+    "url": "https://www.lavenir.net/actu/belgique/politique/2026/11/06/demission-de-bart-de-wever-refusee-et-sursis-de-10-jours-pour-le-budget-ce-quil-faut-retenir-de-ce-vendredi-a-haute-intensite-politique-ODH4VWTH2NA3NOCQJGQRFEH774/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "pm-roi-nov23-2026": {
+    "media": "Paris Match Belgique",
+    "date": "2026-11-23",
+    "titre": "Bart De Wever chez le roi Philippe : aucune avancée décisive, mais le Premier ministre poursuit sa mission",
+    "url": "https://www.parismatch.be/actualites/politique/2026/11/23/bart-de-wever-chez-le-roi-philippe-aucune-avancee-decisive-mais-le-premier-ministre-poursuit-sa-mission-V5J4NT4NONFV3FE5LNBL7HMFKA/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "bs-contre-ultimatum-2026": {
+    "media": "Brussels Signal",
+    "auteur": "Carl Deconinck",
+    "date": "2026-11-25",
+    "titre": "Flemish socialists hit back with counter-ultimatum in Belgian budget standoff",
+    "url": "https://brusselssignal.eu/2026/11/flemish-socialists-hit-back-with-counter-ultimatum-in-belgian-budget-standoff/",
+    "langue": "en",
+    "type": "presse"
+  },
+  "pm-conclave-dec3-2026": {
+    "media": "Paris Match Belgique (Belga)",
+    "date": "2026-12-03",
+    "titre": "Crise gouvernementale : Bart De Wever annonce la tenue d’un conclave au finish",
+    "url": "https://www.parismatch.be/actualites/politique/2026/12/03/crise-gouvernementale-bart-de-wever-annonce-la-tenue-dun-conclave-au-finish-CEL6GF6SVFBNVH2XWNUUJ4WV3M/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "21news-conclave-dec7-2026": {
+    "media": "21News",
+    "auteur": "Demetrio Scagliola",
+    "date": "2026-12-07",
+    "titre": "L’Arizona entre en conclave : Bouchez fixe sa priorité, la relance de l’économie du pays",
+    "url": "https://www.21news.be/larizona-entre-en-conclave-bouchez-fixe-sa-priorite-la-relance-de-leconomie-du-pays/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "lalibre-verlinden-2026": {
+    "media": "La Libre Belgique (Belga)",
+    "date": "2026-12-10",
+    "titre": "À la Chambre, ce jeudi, Annelies Verlinden reçoit les remontrances de l’opposition et… de certains partenaires",
+    "url": "https://lalibre.be/belgique/politique-belge/2026/12/10/a-la-chambre-ce-jeudi-annelies-verlinden-recoit-les-remontrances-de-lopposition-et-de-certains-partenaires-553MY5KKMRGCXHDDB27NS77RX4",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "lalibre-dec10-2026": {
+    "media": "La Libre Belgique (Belga)",
+    "date": "2026-12-10",
+    "titre": "Où en sont les négociations entre les partenaires de l’Arizona ? « Il reste un gros problème »",
+    "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/10/ou-en-sont-les-negociations-entre-les-partenaires-de-larizona-il-reste-un-gros-probleme-DVESVF5CGJCCNOOFNGSDPMNVYY/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "lavenir-retro-2026": {
+    "media": "L’Avenir (Belga)",
+    "date": "2026-12-12",
+    "titre": "TVA, épaules les plus larges : retour sur le sac de nœuds budgétaire qui a fini par étrangler l’Arizona",
+    "url": "https://www.lavenir.net/actu/belgique/politique/2026/12/12/tva-epaules-les-plus-larges-retour-sur-le-sac-de-noeuds-budgetaire-qui-a-fini-par-etrangler-larizona-SSXDFESYLZETLIJCAJOGJZWSPU/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "lavenir-analyse-2026": {
+    "media": "L’Avenir",
+    "auteur": "Guillaume Barkhuysen",
+    "date": "2026-12-12",
+    "titre": "Comment Bart De Wever a perdu la bataille du budget : l’Arizona face à l’impossible compromis",
+    "url": "https://www.lavenir.net/actu/belgique/2026/12/12/comment-bart-de-wever-a-perdu-la-bataille-du-budget-larizona-face-a-limpossible-compromis-I4TAJ2WLJ5BB3PDQZNJK5USOXA/",
+    "langue": "fr",
+    "type": "analyse",
+    "acces": "réservé aux abonnés (partie visible consultée)"
+  },
+  "lalibre-direct-dec12-2026": {
+    "media": "La Libre Belgique",
+    "date": "2026-12-12",
+    "titre": "Direct – Crise gouvernementale : Bart De Wever prend la parole après sa démission, « ma déception est particulièrement grande »",
+    "url": "https://lalibre.be/belgique/politique-belge/2026/12/12/crise-gouvernementale-bart-de-wever-remet-la-demission-du-gouvernement-au-roi-YIIAO7LJ4JHDLNJP5D4CVUZGLA",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "lalibre-jambon-dec12-2026": {
+    "media": "La Libre Belgique (Belga)",
+    "date": "2026-12-12",
+    "titre": "Chute du gouvernement – B. De Wever peut encore mener à bien cette « immense mission » – Jan Jambon",
+    "url": "https://lalibre.be/dernieres-depeches/2026/12/12/chute-du-gouvernement-b-de-wever-peut-encore-mener-a-bien-cette-immense-mission-jan-jambon-BE66OYDT55HBHKUU7HZGTNRTLE",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "pmag-dec12-2026": {
+    "media": "P-Magazine",
+    "date": "2026-12-12",
+    "titre": "Arizona is gevallen: koning Filip heeft er ook genoeg van",
+    "url": "https://p-magazine.com/nl/articles/arizona-is-gevallen-koning-filip-heeft-er-ook-genoeg-van",
+    "langue": "nl",
+    "type": "presse"
+  },
+  "dh-video-dec12-2026": {
+    "media": "La DH",
+    "date": "2026-12-12",
+    "titre": "« Je vous dois des explications » : la première réaction de Bart De Wever après la chute du gouvernement Arizona (vidéo)",
+    "url": "https://www.dhnet.be/actu/belgique/2026/12/12/je-vous-dois-donc-des-explications-la-premiere-reaction-de-bart-de-wever-apres-la-chute-du-gouvernement-arizona-video-HMLITOZL6JEK3JCAWSITCCWQCI/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "dh-scenarios-dec12-2026": {
+    "media": "La DH",
+    "date": "2026-12-12",
+    "titre": "« Il n’y a plus le choix » : le gouvernement De Wever est tombé, élections, nouvelle coalition… les scénarios qui attendent la Belgique",
+    "url": "https://www.dhnet.be/actu/belgique/2026/12/12/il-ny-a-peut-etre-plus-le-choix-le-gouvernement-de-wever-au-pied-du-mur-elections-nouvelle-coalition-les-scenarios-qui-attendent-la-belgique-RY375CS7DNDLTNG2FWD3PO5QF4/",
+    "langue": "fr",
+    "type": "analyse",
+    "acces": "réservé aux abonnés (partie visible consultée)"
+  },
+  "bt-reactions-dec12-2026": {
+    "media": "The Brussels Times",
+    "date": "2026-12-12",
+    "titre": "‘Elections alone will not be enough’: Belgian political parties react to De Wever’s resignation",
+    "url": "https://www.brusselstimes.com/belgium/2447480/elections-alone-will-not-be-enough-belgian-political-parties-react-to-pm-de-wevers-resignation/",
+    "langue": "en",
+    "type": "presse"
+  },
+  "mancho-dec12-2026": {
+    "media": "Mancho",
+    "date": "2026-12-12",
+    "titre": "De regering-De Wever is gevallen: dit kan er nu allemaal gebeuren",
+    "url": "https://mancho.be/2026/12/12/de-regering-de-wever-is-gevallen-dit-kan-er-nu-allemaal-gebeuren/",
+    "langue": "nl",
+    "type": "analyse"
+  },
+  "vrt-liveblog-dec12-2026": {
+    "media": "VRT NWS (direct)",
+    "date": "2026-12-12",
+    "titre": "Vicepremiers Jambon en Prévot denken aan doorstart van regering, Bouchez: « Ik steun BDW II »",
+    "url": "https://www.vrt.be/vrtnws/nl/liveblog/vicepremiers-jambon-en-prevot-denken-aan-doorstart-van-regering~1796023339820/",
+    "langue": "nl",
+    "type": "presse",
+    "note": "Seul le titre du direct a pu être consulté ; son contenu n’a pas été vérifié."
+  },
+  "daardaar-vandeneynde-2026": {
+    "media": "DaarDaar (traduction de Het Laatste Nieuws)",
+    "auteur": "Isolde Van den Eynde",
+    "date": "2026-11-04",
+    "titre": "Démission de Bart De Wever : chronique d’une mort annoncée",
+    "url": "https://daardaar.be/rubriques/politique/demission-de-bart-de-wever-chronique-dune-mort-annoncee/",
+    "langue": "fr",
+    "type": "analyse"
+  },
+  "bam-magnette-2026": {
+    "media": "Business AM",
+    "date": "2026-12-08",
+    "titre": "Paul Magnette aspire à un gouvernement progressiste en cas d’élections anticipées",
+    "url": "https://fr.businessam.be/paul-magnette-aspire-a-un-gouvernement-progressiste-en-cas-delections-anticipees/",
+    "langue": "fr",
+    "type": "presse",
+    "acces": "réservé aux abonnés (chapeau consulté)"
+  },
+  "bam-verlinden-vote-2026": {
+    "media": "Business AM",
+    "date": "2026-12-11",
+    "titre": "Stemming over vertrouwen in minister Verlinden strandt op één ontbrekende stem nadat Bouchez weigert deel te nemen",
+    "url": "https://businessam.be/stemming-over-vertrouwen-in-minister-verlinden-strandt-op-een-ontbrekende-stem-nadat-bouchez-weigert-deel-te-nemen/",
+    "langue": "nl",
+    "type": "presse"
+  },
+  "headliner-bouchez-2026": {
+    "media": "Headliner.nl (d’après VRT NWS)",
+    "date": "2026-12-11",
+    "titre": "Hoe MR-voorzitter Bouchez gisteravond eigenhandig een bom onder het conclaaf heeft gelegd",
+    "url": "https://www.headliner.nl/item/hoe-mr-voorzitter-bouchez-gisteravond-eigenhandig-een-bom-onder-het-conclaaf-heeft-gelegd-vrt-208080",
+    "langue": "nl",
+    "type": "presse"
+  },
+  "bam-weekend-decisif-2026": {
+    "media": "Business AM",
+    "date": "2026-12-11",
+    "titre": "Week-end décisif pour le gouvernement De Wever : les négociations budgétaires entrent dans leur phase finale, mais le parti Vooruit continue de faire obstacle",
+    "url": "https://fr.businessam.be/week-end-decisif-pour-le-gouvernement-de-wever-les-negociations-budgetaires-entrent-dans-leur-phase-finale-mais-le-parti-vooruit-continue-de-faire-obstacle/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "bruzz-conclave-dec12-2026": {
+    "media": "BRUZZ (Belga)",
+    "date": "2026-12-12",
+    "titre": "Regeringscrisis: begrotingsoverleg zit erop, onduidelijk hoe het verder gaat",
+    "url": "https://www.bruzz.be/actua/politiek/regeringscrisis-begrotingsoverleg-zit-erop-onduidelijk-hoe-het-verder-gaat-2026-12-12",
+    "langue": "nl",
+    "type": "presse"
+  },
+  "bruzz-ontslag-dec12-2026": {
+    "media": "BRUZZ (Belga)",
+    "date": "2026-12-12",
+    "titre": "De Wever dient om 13 uur ontslag regering in",
+    "url": "https://www.bruzz.be/actua/politiek/de-wever-dient-om-13-uur-ontslag-regering-2026-12-12",
+    "langue": "nl",
+    "type": "presse",
+    "note": "Version de la matinée consultée ; l’article a ensuite été enrichi."
+  },
+  "21news-verougstraete-2026": {
+    "media": "21News",
+    "date": "2026-12-12",
+    "titre": "« Aujourd’hui, j’ai mal à mon pays » : Yvan Verougstraete réagit à l’échec des négociations de l’Arizona",
+    "url": "https://www.21news.be/aujourdhui-jai-mal-a-mon-pays-yvan-verougstraete-reagit-a-lechec-des-negociations-de-larizona/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "21news-dewever-video-2026": {
+    "media": "21News",
+    "date": "2026-12-12",
+    "titre": "« La volonté politique faisait malheureusement défaut » : Bart De Wever sort du silence et explique sa démission",
+    "url": "https://www.21news.be/la-volonte-politique-faisait-malheureusement-defaut-bart-de-wever-sort-du-silence-et-explique-sa-demission/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "21news-bouchez-dec12-2026": {
+    "media": "21News",
+    "date": "2026-12-12",
+    "titre": "Georges-Louis Bouchez veut sauver l’Arizona : « Ne jetons pas tout à la poubelle pour un milliard »",
+    "url": "https://www.21news.be/georges-louis-bouchez-veut-sauver-larizona-ne-jetons-pas-tout-a-la-poubelle-pour-un-milliard/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "reuters-dec12-2026": {
+    "media": "Reuters, via Boursorama",
+    "date": "2026-12-12",
+    "titre": "Belgique – De Wever et le gouvernement démissionnent pour cause d’impasse budgétaire",
+    "url": "https://www.boursorama.com/bourse/actualites/belgique-de-wever-et-le-gouvernement-demissionnent-pour-cause-d-impasse-budgetaire-a6513dedbe3fa486387adfd2218a1942",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "democrata-dec12-2026": {
+    "media": "Demócrata",
+    "date": "2026-12-12",
+    "titre": "Le gouvernement belge tombe : qu’est-ce qui change pour le pays et pour l’Europe",
+    "url": "https://www.democrata.es/fr/europe/le-gouvernement-belge-s-effondre-qu-est-ce-qui-change-pour-le-pays-et-pour-l-europe/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "knack-maddens-2026": {
+    "media": "Knack",
+    "date": "2026-12-12",
+    "titre": "Bart Maddens voorspelt noodregering-De Wever en verkiezingen in maart",
+    "url": "https://www.knack.be/nieuws/belgie/politiek/bart-maddens-noodregering-de-wever-vervroegde-verkiezingen-maart/",
+    "langue": "nl",
+    "type": "analyse",
+    "note": "Article non consulté directement (accès refusé) ; contenu connu par une revue de presse, à vérifier."
+  },
+  "knack-live-dec12-2026": {
+    "media": "Knack (direct)",
+    "date": "2026-12-12",
+    "titre": "MR-voorzitter Bouchez en vicepremiers Jambon en Prévot vragen dat De Wever voortdoet",
+    "url": "https://www.knack.be/nieuws/belgie/politiek/live/verkiezingen-2024/mr-voorzitter-bouchez-en-vicepremiers-jambon-en-prevot-vragen-dat-de-wever-voortdoet-1269309/",
+    "langue": "nl",
+    "type": "presse",
+    "note": "Seul le titre a pu être consulté."
+  }
+}
