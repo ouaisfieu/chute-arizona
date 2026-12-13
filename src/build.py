@@ -27,7 +27,10 @@ SRC = RACINE / "src"
 URL_BASE = "https://ouaisfieu.github.io/chute-arizona/"
 SITE = "La chute de l’Arizona"
 SOUS_TITRE = "Encyclopédie de la crise du gouvernement De Wever (2025-2026)"
-ETAT = "12 décembre 2026"
+ETAT = "13 décembre 2026"
+MOMENT = "mi-journée"
+# Date de consultation par défaut des sources non datées (champ « consulte » pour la préciser)
+CONSULTE_DEFAUT = "2026-12-12"
 
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet",
         "août", "septembre", "octobre", "novembre", "décembre"]
@@ -74,7 +77,8 @@ def format_source(s: dict) -> str:
         f'« <a href="{esc(s["url"])}" rel="noopener" hreflang="{esc(s.get("langue", "fr"))}">'
         f'{esc(s["titre"])}</a> »,')
     morceaux.append(f"<cite>{esc(s['media'])}</cite>,")
-    morceaux.append(date_fr(s["date"]) + "." if s.get("date") else "consulté le " + ETAT + ".")
+    morceaux.append(date_fr(s["date"]) + "." if s.get("date")
+                    else "consulté le " + date_fr(s.get("consulte", CONSULTE_DEFAUT)) + ".")
     extra = []
     if s.get("langue") and s["langue"] != "fr":
         extra.append({"en": "en anglais", "nl": "en néerlandais"}.get(s["langue"], s["langue"]))
@@ -137,18 +141,18 @@ def barre(titre: str, segments: list[tuple[str, int]], legende: str) -> str:
 
 
 def graphique_sieges() -> str:
-    actuel = [("nva", 23), ("mr", 20), ("cdv", 11), ("le", 14), ("vooruit", 13), ("autres", 69)]
-    alternatif = [("nva", 23), ("mr", 20), ("cdv", 11), ("le", 14), ("anders", 7),
+    actuel = [("nva", 23), ("mr", 18), ("cdv", 11), ("le", 15), ("vooruit", 13), ("autres", 70)]
+    alternatif = [("nva", 23), ("mr", 18), ("cdv", 11), ("le", 15), ("anders", 8),
                   ("dedecker", 1), ("autres", 74)]
     lignes_tableau = [
         ("N-VA", "23", "23", "24 élus en 2024 ; Jean-Marie Dedecker a quitté le groupe le 3 février 2025"),
-        ("MR", "20", "20", ""),
+        ("MR", "18", "18", "20 élus sur les listes MR en 2024 ; Alexia Bertrand (Open Vld) siège avec Anders, Michel De Maegd rejoint Les Engagés en janvier 2026"),
         ("CD&V", "11", "11", ""),
-        ("Les Engagés", "14", "14", ""),
+        ("Les Engagés", "15", "15", "14 élus en 2024, plus Michel De Maegd (ex-MR)"),
         ("Vooruit", "13", "—", "quitte la majorité dans ce scénario"),
-        ("Anders (ex-Open Vld)", "—", "7", "7 élus en 2024 sous le nom Open Vld"),
+        ("Anders (ex-Open Vld)", "—", "8", "7 élus en 2024 sous le nom Open Vld, plus Alexia Bertrand"),
         ("Jean-Marie Dedecker", "—", "1", "député indépendant"),
-        ("<strong>Total majorité</strong>", "<strong>81</strong>", "<strong>76</strong>", "majorité absolue : 76 sièges sur 150"),
+        ("<strong>Total majorité</strong>", "<strong>80</strong>", "<strong>76</strong>", "majorité absolue : 76 sièges sur 150"),
     ]
     tableau = "".join(
         f"<tr><th scope=\"row\">{a}</th><td class=\"num\">{b}</td><td class=\"num\">{c}</td><td>{d}</td></tr>"
@@ -163,10 +167,10 @@ def graphique_sieges() -> str:
     <span>Sièges sur 150 ; le trait vertical marque la majorité absolue (76 sièges).</span>
   </figcaption>
   <ul class="legende">{legende}</ul>
-  {barre("Majorité Arizona (2025-2026) : 81 sièges", actuel,
-         "Majorité Arizona : N-VA 23, MR 20, CD&V 11, Les Engagés 14, Vooruit 13, soit 81 sièges sur 150")}
-  {barre("Majorité sans Vooruit évoquée le 12 décembre 2026 : 76 sièges", alternatif,
-         "Majorité de rechange : N-VA 23, MR 20, CD&V 11, Les Engagés 14, Anders 7, Jean-Marie Dedecker 1, soit 76 sièges sur 150")}
+  {barre("Majorité Arizona (décompte de fin 2026) : 80 sièges", actuel,
+         "Majorité Arizona : N-VA 23, MR 18, CD&V 11, Les Engagés 15, Vooruit 13, soit 80 sièges sur 150")}
+  {barre("Majorité sans Vooruit évoquée en décembre 2026 : 76 sièges", alternatif,
+         "Majorité de rechange : N-VA 23, MR 18, CD&V 11, Les Engagés 15, Anders 8, Jean-Marie Dedecker 1, soit 76 sièges sur 150")}
   <details class="tableau-donnees">
     <summary>Voir les données sous forme de tableau</summary>
     <div class="table-scroll">
@@ -294,7 +298,7 @@ def gabarit(slug: str, meta: dict, corps: str, notes: str) -> str:
 <header class="article-entete">
   <p class="surtitre">{esc(meta.get('surtitre', 'Encyclopédie'))}</p>
   <h1>{esc(meta['titre'])}</h1>
-  <p class="maj">État des connaissances au {ETAT} (soir) · <a href="sources.html#methode">Méthode</a></p>
+  <p class="maj">État des connaissances au {ETAT} ({MOMENT}) · <a href="sources.html#methode">Méthode</a></p>
 </header>
 {corps}
 {notes}

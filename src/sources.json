@@ -468,5 +468,165 @@
     "langue": "nl",
     "type": "presse",
     "note": "Seul le titre a pu être consulté."
+  },
+  "vrt-demaegd-2026": {
+    "media": "VRT NWS",
+    "date": "2026-01-06",
+    "titre": "Kamerlid Michel De Maegd ruilt de MR in voor Les Engagés",
+    "url": "https://www.vrt.be/vrtnws/nl/2026/01/06/kamerlid-michel-de-maegd-ruilt-de-mr-in-voor-les-engages/",
+    "langue": "nl",
+    "type": "presse",
+    "note": "Seul le titre a pu être consulté."
+  },
+  "rtbf-arithmetique-nov2026": {
+    "media": "RTBF",
+    "date": "2026-11-25",
+    "titre": "Anders pour remplacer Vooruit : cette majorité alternative est-elle réellement faisable mathématiquement ? Testez par vous-même",
+    "url": "https://www.rtbf.be/article/anders-pour-remplacer-vooruit-cette-majorite-alternative-est-elle-reellement-faisable-mathematiquement-testez-par-vous-meme-11820955",
+    "langue": "fr",
+    "type": "analyse"
+  },
+  "ec-prevision-automne-2026": {
+    "media": "Commission européenne",
+    "date": "2026-11-17",
+    "titre": "Economic forecast for Belgium (Autumn 2026 Economic Forecast)",
+    "url": "https://economy-finance.ec.europa.eu/economic-surveillance-eu-economies/belgium/economic-forecast-belgium_en",
+    "langue": "en",
+    "type": "institution"
+  },
+  "belga-ec-printemps-2026": {
+    "media": "Belga News Agency",
+    "date": "",
+    "titre": "EU warns Belgium will remain eurozone’s worst budget performer as deficit stays high",
+    "url": "https://www.belganewsagency.eu/eu-warns-belgium-will-remain-eurozones-worst-budget-performer-as-deficit-stays-high",
+    "langue": "en",
+    "type": "presse",
+    "consulte": "2026-12-13",
+    "note": "Article non daté ; les chiffres, différents de la prévision d’automne, semblent se rapporter à une prévision antérieure."
+  },
+  "bt-beke-dec11-2026": {
+    "media": "The Brussels Times",
+    "date": "2026-12-11",
+    "titre": "MR leader gave De Wever’s coalition ‘the middle finger’, says CD&V legislator",
+    "url": "https://www.brusselstimes.com/2446809/mr-leader-gave-de-wevers-coalition-the-middle-finger-says-cdv-legislator",
+    "langue": "en",
+    "type": "presse"
+  },
+  "dh-coulisses-dec12-2026": {
+    "media": "La DH",
+    "auteur": "Mathieu Ladeveze",
+    "date": "2026-12-12",
+    "titre": "Démission par SMS, vetos des Engagés, nouveau refus de Vooruit, blocage du MR… : les coulisses d’une dernière soirée de négociations chaotique",
+    "url": "https://www.dhnet.be/actu/belgique/2026/12/12/demission-par-sms-vetos-des-engages-nouveau-refus-de-vooruit-etc-les-coulisses-dune-derniere-soiree-de-negociations-chaotique-X7RFER7QMFAHDCX2PVXPAAJEZY/",
+    "langue": "fr",
+    "type": "presse",
+    "acces": "réservé aux abonnés (partie visible consultée)"
+  },
+  "bx1-scenarios-dec12-2026": {
+    "media": "BX1",
+    "auteur": "Bryan Mommart",
+    "date": "2026-12-12",
+    "titre": "Démission du gouvernement De Wever : quels scénarios pour la suite ?",
+    "url": "https://bx1.be/categories/news/demission-du-gouvernement-de-wever-quels-scenarios-pour-la-suite/",
+    "langue": "fr",
+    "type": "analyse"
+  },
+  "rtbf-etapes-dec12-2026": {
+    "media": "RTBF",
+    "auteur": "Guillaume Woelfle",
+    "date": "2026-12-12",
+    "titre": "La démission de Bart De Wever acceptée : quelles sont les prochaines étapes jusqu’aux élections ?",
+    "url": "https://rtbf.be/article/la-demission-de-bart-de-wever-acceptee-quelles-sont-les-prochaines-etapes-jusqu-aux-elections-11829241",
+    "langue": "fr",
+    "type": "analyse"
+  },
+  "rtbf-alternatives-dec12-2026": {
+    "media": "RTBF",
+    "auteur": "Guillaume Woelfle",
+    "date": "2026-12-12",
+    "titre": "Chute du gouvernement fédéral : entrée au gouvernement d’Anders ou du PS, nouvelles élections… que peut-il se passer ensuite ?",
+    "url": "https://www.rtbf.be/article/chute-du-gouvernement-federal-entree-au-gouvernement-d-anders-ou-du-ps-nouvelles-elections-que-peut-il-se-passer-ensuite-11829173",
+    "langue": "fr",
+    "type": "analyse"
+  },
+  "lavenir-delwit-dec12-2026": {
+    "media": "L’Avenir",
+    "auteur": "François-Xavier Giot",
+    "date": "2026-12-12",
+    "titre": "Anders ou le PS au gouvernement, élections anticipées, Georges-Louis Bouchez Premier : quels scénarii après la démission de Bart De Wever ? (décryptage)",
+    "url": "https://www.lavenir.net/actu/belgique/politique/2026/12/12/anders-ou-le-ps-au-gouvernement-elections-anticipees-georges-louis-bouchez-premier-quels-scenarii-apres-la-demission-de-bart-de-wever-decryptage-NWXMRVP2ORB6LEJ2QJ45WGJJ4Y/",
+    "langue": "fr",
+    "type": "analyse"
+  },
+  "bt-suite-dec12-2026": {
+    "media": "The Brussels Times",
+    "auteur": "Josse Van Dessel",
+    "date": "2026-12-12",
+    "titre": "What’s next now that De Wever’s government has resigned?",
+    "url": "https://www.brusselstimes.com/belgium/2447454/whats-next-now-that-de-wevers-government-has-resigned/",
+    "langue": "en",
+    "type": "analyse"
+  },
+  "mancho-bouchez-dec13-2026": {
+    "media": "Mancho",
+    "date": "2026-12-13",
+    "titre": "Georges-Louis Bouchez doet opmerkelijk voorstel om regeringscrisis op te lossen: dit scenario stelt hij voor",
+    "url": "https://mancho.be/2026/12/13/georges-louis-bouchez-doet-opmerkelijk-voorstel-om-regeringscrisis-op-te-lossen-dit-scenario-stelt-hij-voor/",
+    "langue": "nl",
+    "type": "presse",
+    "note": "Reprend, d’après HLN, des propos tenus le 12 décembre au soir à la télévision flamande (VTM selon Mancho, VRT selon BRUZZ)."
+  },
+  "mancho-mahdi-dec13-2026": {
+    "media": "Mancho",
+    "date": "2026-12-13",
+    "titre": "Sammy Mahdi duidt twee ‘schuldigen’ aan voor val van de regering: “Gedegouteerd!”",
+    "url": "https://mancho.be/2026/12/13/sammy-mahdi-duidt-twee-schuldigen-aan-voor-val-van-de-regering-gedegouteerd/",
+    "langue": "nl",
+    "type": "presse",
+    "note": "Reprend un entretien accordé à HLN."
+  },
+  "mancho-scenarios-dec13-2026": {
+    "media": "Mancho",
+    "date": "2026-12-13",
+    "titre": "Nieuwe verkiezingen zijn lang niet zeker: ook deze 4 opvallende scenario’s liggen op tafel",
+    "url": "https://mancho.be/2026/12/13/nieuwe-verkiezingen-zijn-lang-niet-zeker-ook-deze-4-opvallende-scenarios-liggen-op-tafel/",
+    "langue": "nl",
+    "type": "analyse"
+  },
+  "bruzz-dec13-2026": {
+    "media": "BRUZZ",
+    "date": "2026-12-13",
+    "titre": "Na val van de regering: “De Wever kan immense opdracht nog tot een goed einde brengen”",
+    "url": "https://www.bruzz.be/actua/politiek/na-val-van-de-regering-de-wever-kan-immense-opdracht-nog-tot-een-goed-einde-brengen-2026-12-13",
+    "langue": "nl",
+    "type": "presse"
+  },
+  "dh-affaires-courantes-dec13-2026": {
+    "media": "La DH",
+    "auteur": "Ludovic Jimenez",
+    "date": "2026-12-13",
+    "titre": "« Les affaires courantes, c’est comme les travaux, on ne sait jamais quand ça se termine » : la Belgique s’engage dans une longue période d’incertitude",
+    "url": "https://www.dhnet.be/actu/belgique/2026/12/13/les-affaires-courantes-cest-comme-les-travaux-on-ne-sait-jamais-quand-ca-se-termine-la-belgique-sengage-dans-une-longue-periode-dincertitude-F5P7QWHXGBH5DAMOTMRF2UMIA4/",
+    "langue": "fr",
+    "type": "analyse",
+    "acces": "réservé aux abonnés (partie visible consultée)"
+  },
+  "vrt-doorstart-dec13-2026": {
+    "media": "VRT NWS (direct)",
+    "date": "2026-12-13",
+    "titre": "Hoe concreet is idee van doorstart regering, 1 dag na de val? “Er zijn al contacten tussen de partijen”",
+    "url": "https://www.vrt.be/vrtnws/nl/liveblog/hoe-concreet-is-idee-van-doorstart-regering-1-dag-na-de-val-e~1796023339820/",
+    "langue": "nl",
+    "type": "presse",
+    "note": "Seul le titre a pu être consulté."
+  },
+  "vrt-sinardet-dec13-2026": {
+    "media": "VRT NWS (direct)",
+    "date": "2026-12-13",
+    "titre": "Was doorstart na val van regering bewuste strategie? “Daar lijkt het steeds meer op”, zegt politicoloog Sinardet",
+    "url": "https://vrt.be/vrtnws/nl/liveblog/magnette-ziet-geen-andere-optie-dan-verkiezingen-terwijl-bouch~1796023339820",
+    "langue": "nl",
+    "type": "presse",
+    "note": "Seul le titre a pu être consulté."
   }
 }
