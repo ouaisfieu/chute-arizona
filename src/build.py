@@ -27,8 +27,8 @@ SRC = RACINE / "src"
 URL_BASE = "https://ouaisfieu.github.io/chute-arizona/"
 SITE = "La chute de l’Arizona"
 SOUS_TITRE = "Encyclopédie de la crise du gouvernement De Wever (2025-2026)"
-ETAT = "13 décembre 2026"
-MOMENT = "mi-journée"
+ETAT = "18 décembre 2026"
+MOMENT = "matin"
 # Date de consultation par défaut des sources non datées (champ « consulte » pour la préciser)
 CONSULTE_DEFAUT = "2026-12-12"
 
@@ -346,7 +346,7 @@ def main() -> None:
         print("avertissement : sources jamais citées :", ", ".join(inutilisees))
 
     urls = [URL_BASE + ("" if s == "index.html" else s) for s, _ in NAV]
-    plan = "".join(f"<url><loc>{u}</loc><lastmod>{date(2026, 12, 12).isoformat()}</lastmod></url>" for u in urls)
+    plan = "".join(f"<url><loc>{u}</loc><lastmod>{date(2026, 12, 18).isoformat()}</lastmod></url>" for u in urls)
     (RACINE / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{plan}</urlset>\n',
