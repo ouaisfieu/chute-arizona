@@ -628,5 +628,339 @@
     "langue": "nl",
     "type": "presse",
     "note": "Seul le titre a pu être consulté."
+  },
+  "rtbf-sommet-reporte-dec10-2026": {
+    "media": "RTBF",
+    "date": "2026-12-10",
+    "titre": "Pas de budget européen pour Noël : le sommet des dirigeants de l’UE est reporté en janvier",
+    "url": "https://www.rtbf.be/article/pas-de-budget-europeen-pour-noel-le-sommet-des-dirigeants-de-l-ue-est-reporte-en-janvier-11828221",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "bruzz-nva-dec13-2026": {
+    "media": "BRUZZ",
+    "date": "2026-12-13",
+    "titre": "Na val regering-De Wever: N-VA wil Kamer voorlopig niet ontbinden",
+    "url": "https://www.bruzz.be/actua/politiek/na-val-regering-de-wever-n-va-wil-kamer-voorlopig-niet-ontbinden-2026-12-13",
+    "langue": "nl",
+    "type": "presse"
+  },
+  "mancho-bromance-dec13-2026": {
+    "media": "Mancho",
+    "date": "2026-12-13",
+    "titre": "Politieke ‘bromance’ voorbij: heeft Conner Rousseau premier Bart De Wever bedrogen?",
+    "url": "https://mancho.be/2026/12/13/politiek-bromance-voorbij-heeft-conner-rousseau-premier-bart-de-wever-bedrogen/",
+    "langue": "nl",
+    "type": "presse",
+    "note": "Reprend, d’après HLN, des sources internes anonymes."
+  },
+  "dh-vooruit-garanties-dec14-2026": {
+    "media": "La DH (dépêche Belga)",
+    "date": "2026-12-14",
+    "titre": "Chute du gouvernement - Pour Vooruit, une relance n’est possible qu’avec des « garanties très claires »",
+    "url": "https://www.dhnet.be/dernieres-depeches/2026/12/14/chute-du-gouvernement-pour-vooruit-une-relance-nest-possible-quavec-des-garanties-tres-claires-JQ3SLF3XZJA3VLLJU77GUTGONU/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "lalibre-rousseau-dec14-2026": {
+    "media": "La Libre (Belga)",
+    "date": "2026-12-14",
+    "titre": "Chute du gouvernement : « Il y a des personnes autour de la table en qui je n’aurai jamais confiance », déclare Rousseau",
+    "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/14/chute-du-gouvernement-il-y-a-des-personnes-autour-de-la-table-en-qui-je-naurai-jamais-confiance-declare-rousseau-23V5ZV4ZO5BWRFUVWZDRNBF5CY/",
+    "langue": "fr",
+    "type": "presse",
+    "note": "Reprend des entretiens parus dans Het Nieuwsblad, De Morgen, De Standaard et Het Laatste Nieuws."
+  },
+  "bruzz-rousseau-dec14-2026": {
+    "media": "BRUZZ",
+    "date": "2026-12-14",
+    "titre": "Voor Vooruit kan doorstart federale regering alleen bij ‘heel duidelijke garanties’",
+    "url": "https://www.bruzz.be/actua/politiek/na-val-regering-rousseau-blaast-warm-en-koud-over-doorstart-regering-de-wever-2026-12-14",
+    "langue": "nl",
+    "type": "presse"
+  },
+  "dh-mr-relance-dec14-2026": {
+    "media": "La DH (dépêche Belga)",
+    "date": "2026-12-14",
+    "titre": "Chute du gouvernement - Pour le MR, la solution demeure la relance de l’Arizona",
+    "url": "https://www.dhnet.be/dernieres-depeches/2026/12/14/chute-du-gouvernement-pour-le-mr-la-solution-demeure-la-relance-de-larizona-KPA62VTLFFHPVE53DSB5QKXTEQ/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "21news-bouchez-dec14-2026": {
+    "media": "21News",
+    "auteur": "Harrison du Bus",
+    "date": "2026-12-14",
+    "titre": "« Sur les dix milliards recherchés, neuf ont déjà été obtenus » : Georges-Louis Bouchez appelle à ressusciter l’Arizona",
+    "url": "https://www.21news.be/sur-les-dix-milliards-recherches-neuf-ont-deja-ete-obtenus-georges-louis-bouchez-appelle-a-ressusciter-larizona/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "bt-elections-dec14-2026": {
+    "media": "The Brussels Times",
+    "auteur": "Christopher Richards",
+    "date": "2026-12-14",
+    "titre": "Is Belgium headed for new elections? Or a microwaved government?",
+    "url": "https://www.brusselstimes.com/belgium/2450020/is-belgium-headed-for-new-elections-or-a-microwaved-government",
+    "langue": "en",
+    "type": "analyse"
+  },
+  "lalibre-dossiers-dec14-2026": {
+    "media": "La Libre",
+    "auteur": "Antoine Clevers",
+    "date": "2026-12-14",
+    "titre": "Nucléaire, Belfius, F-35… Que vont devenir ces dossiers avec un gouvernement en affaires courantes ?",
+    "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/14/nucleaire-belfius-f-35-que-vont-devenir-ces-dossiers-avec-un-gouvernement-en-affaires-courantes-MEEUBKZCLJBRZL23Q6S37OILFI/",
+    "langue": "fr",
+    "type": "analyse"
+  },
+  "dh-budget-europeen-dec14-2026": {
+    "media": "La DH (Belga)",
+    "date": "2026-12-14",
+    "titre": "« Même en affaires courantes, Bart De Wever pourra négocier le budget européen »",
+    "url": "https://www.dhnet.be/actu/belgique/2026/12/14/meme-en-affaires-courantes-bart-de-wever-pourra-negocier-le-budget-europeen-2C24OEMM3NBOFGTJO6KNUE4PO4/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "dh-bertrand-dec15-2026": {
+    "media": "La DH (dépêche Belga)",
+    "date": "2026-12-15",
+    "titre": "Chute du gouvernement - Alexia Bertrand estime qu’une majorité avec Anders est « faisable »",
+    "url": "https://www.dhnet.be/dernieres-depeches/2026/12/15/chute-du-gouvernement-alexia-bertrand-estime-quune-majorite-avec-anders-est-faisable-26IBV3NVBBFOVOS25DR725XTEE/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "dh-chambre-dec15-2026": {
+    "media": "La DH (direct)",
+    "auteur": "Marie Rigot",
+    "date": "2026-12-15",
+    "titre": "La Chambre a tranché et n’entendra pas Bart De Wever ce mardi : « C’est dégoutant »",
+    "url": "https://www.dhnet.be/actu/belgique/2026/12/15/direct-les-langues-se-delient-sein-du-gouvernement-de-wever-lindecence-de-certains-na-pas-de-limite-Q5QADPV4SJGRVKI42SOLV2E25U/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "dh-opposition-dec15-2026": {
+    "media": "La DH",
+    "auteur": "Mathieu Ladeveze",
+    "date": "2026-12-15",
+    "titre": "« Autant donner la gestion des affaires courantes à Maximus », « Gouvernement de bac à sable » : l’opposition se déchaîne sur un Bart De Wever absent",
+    "url": "https://www.dhnet.be/actu/belgique/2026/12/15/autant-donner-la-gestion-des-affaires-courantes-a-maximus-gouvernement-de-bac-a-sable-lopposition-se-dechaine-sur-un-bart-de-wever-absent-IIGAXSCDDFD5LGSKAF66PEXUEE/",
+    "langue": "fr",
+    "type": "presse",
+    "acces": "réservé aux abonnés (partie visible consultée)"
+  },
+  "bruzz-kamer-dec15-2026": {
+    "media": "BRUZZ",
+    "date": "2026-12-15",
+    "titre": "De Wever komt dinsdag niet naar de Kamer",
+    "url": "https://www.bruzz.be/actua/politiek/de-wever-komt-dinsdag-niet-naar-de-kamer-2026-12-15",
+    "langue": "nl",
+    "type": "presse"
+  },
+  "lalibre-engie-dec16-2026": {
+    "media": "La Libre (Belga)",
+    "date": "2026-12-16",
+    "titre": "Reprise du nucléaire par l’État : la Chambre donne mandat au gouvernement démissionnaire de poursuivre les négociations",
+    "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/16/reprise-du-nucleaire-par-letat-la-chambre-donne-mandat-au-gouvernement-demissionnaire-de-poursuivre-les-negociations-5CFLZWQLWFDA3AZD7U4XG5JA7E/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "lavenir-silence-dec16-2026": {
+    "media": "L’Avenir (Belga)",
+    "date": "2026-12-16",
+    "titre": "Bart De Wever va enfin sortir du silence : il s’exprimera à la Chambre pour la première fois depuis la chute du gouvernement",
+    "url": "https://www.lavenir.net/actu/belgique/politique/2026/12/16/bart-de-wever-va-enfin-sortir-du-silence-il-sexprimera-a-la-chambre-pour-la-premiere-fois-depuis-la-chute-du-gouvernement-PK6RQF4K2JC27IUFJ53O7D2JS4/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "lavenir-scenario-dec16-2026": {
+    "media": "L’Avenir",
+    "auteur": "Aymeric Debongnie",
+    "date": "2026-12-16",
+    "titre": "Une dissolution en janvier et des élections mi-mars, le scénario privilégié de Bart De Wever ?",
+    "url": "https://lavenir.net/actu/belgique/politique/2026/12/16/une-dissolution-en-janvier-et-des-elections-mi-mars-le-scenario-privilegie-de-bart-de-wever-JF2DX2HMSFB6DOWJJDDT3KWDAE",
+    "langue": "fr",
+    "type": "analyse",
+    "acces": "réservé aux abonnés (partie visible consultée)",
+    "note": "S’appuie en partie sur des sources parlementaires anonymes."
+  },
+  "rtbf-verougstraete-dec17-2026": {
+    "media": "RTBF",
+    "auteur": "Arno Goies",
+    "date": "2026-12-17",
+    "titre": "Yvan Verougstraete, président des Engagés : « Nous sommes sur un trajet vers les élections, mais il peut se passer pas mal de choses »",
+    "url": "https://www.rtbf.be/article/yvan-verougstraete-president-des-engages-nous-sommes-sur-un-trajet-vers-les-elections-mais-il-peut-se-passer-pas-mal-de-choses-11831456",
+    "langue": "fr",
+    "type": "presse",
+    "note": "Entretien de Matin Première ; date de publication déduite de la page."
+  },
+  "bx1-verougstraete-dec17-2026": {
+    "media": "BX1",
+    "auteur": "Michel Geyer",
+    "date": "2026-12-17",
+    "titre": "Yvan Verougstraete : « Oui, nous sommes sur le chemin vers des élections »",
+    "url": "https://bx1.be/categories/politique/yvan-verougstraete-oui-nous-sommes-sur-le-chemin-vers-des-elections/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "dh-depraetere-dec17-2026": {
+    "media": "La DH (Belga)",
+    "date": "2026-12-17",
+    "titre": "Chute du gouvernement : des élections semblent l’« évidence même », selon une ministre Vooruit",
+    "url": "https://www.dhnet.be/actu/belgique/2026/12/17/chute-du-gouvernement-des-elections-semblent-levidence-meme-selon-une-ministre-de-la-n-va-KB4T27E3Y5BNBJXE5XTH6LWL2U/",
+    "langue": "fr",
+    "type": "presse",
+    "note": "Reprend un entretien paru dans Krant van West-Vlaanderen."
+  },
+  "pm-dewever-chambre-dec17-2026": {
+    "media": "Paris Match Belgique (Belga)",
+    "date": "2026-12-17",
+    "titre": "Chute du gouvernement : devant la Chambre, Bart De Wever appelle à des élections anticipées",
+    "url": "https://www.parismatch.be/actualites/politique/2026/12/17/chute-du-gouvernement-devant-la-chambre-bart-de-wever-propose-des-elections-anticipees-RY63QOZK6BHZ5LUCTI5BZO66NU/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "lalibre-dewever-chambre-dec17-2026": {
+    "media": "La Libre",
+    "auteur": "Frédéric Chardon",
+    "date": "2026-12-17",
+    "titre": "Bart De Wever ouvre la voie vers des élections anticipées mais garde un (tout petit) espoir de relancer l’Arizona",
+    "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/17/bart-de-wever-ouvre-la-voie-vers-des-elections-anticipees-mais-garde-un-tout-petit-espoir-de-relancer-larizona-GEJMYWNGUVFS5B5473KA55DRZQ/",
+    "langue": "fr",
+    "type": "analyse",
+    "acces": "réservé aux abonnés (partie visible consultée)"
+  },
+  "dh-dewever-chambre-dec17-2026": {
+    "media": "La DH",
+    "auteur": "Mathieu Ladeveze",
+    "date": "2026-12-17",
+    "titre": "« Nous ne résoudrons pas le problème en nous lançant des slogans à la figure semaine après semaine » : Bart De Wever appelle à de nouvelles élections",
+    "url": "https://www.dhnet.be/actu/belgique/2026/12/17/nous-ne-resoudrons-pas-le-probleme-en-nous-lancant-des-slogans-a-la-figure-semaine-apres-semaine-bart-de-wever-appelle-a-de-nouvelles-elections-OU5ZI6QKLBAA7GJ6BIGG7555JM/",
+    "langue": "fr",
+    "type": "presse",
+    "acces": "réservé aux abonnés (partie visible consultée)"
+  },
+  "bx1-dewever-chambre-dec17-2026": {
+    "media": "BX1",
+    "auteur": "Camille Gnonsian",
+    "date": "2026-12-17",
+    "titre": "Bart De Wever ouvre la voie à de nouvelles élections via une révision de la Constitution",
+    "url": "https://bx1.be/categories/politique/bart-de-wever-ouvre-la-voie-a-de-nouvelles-elections-via-une-revision-de-la-constitution/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "21news-dewever-dec17-2026": {
+    "media": "21News",
+    "date": "2026-12-17",
+    "titre": "Bart De Wever prépare la voie vers des élections anticipées sans exclure une nouvelle majorité",
+    "url": "https://www.21news.be/bart-de-wever-prepare-la-voie-vers-des-elections-anticipees-sans-exclure-une-nouvelle-majorite/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "bruzz-dewever-dec17-2026": {
+    "media": "BRUZZ",
+    "date": "2026-12-17",
+    "titre": "De Wever gelooft niet in doorstart van zijn regering: ‘Weinig maturiteit gezien’",
+    "url": "https://www.bruzz.be/actua/politiek/de-wever-gelooft-niet-doorstart-van-zijn-regering-weinig-maturiteit-gezien-2026-12-17",
+    "langue": "nl",
+    "type": "presse"
+  },
+  "reuters-dec17-2026": {
+    "media": "Reuters (via Yahoo News)",
+    "auteur": "Charlotte Van Campenhout",
+    "date": "2026-12-17",
+    "titre": "Outgoing Belgian PM opens way to early elections after government collapse",
+    "url": "https://www.yahoo.com/news/politics/articles/outgoing-belgian-pm-opens-way-170338461.html",
+    "langue": "en",
+    "type": "presse"
+  },
+  "bs-dewever-dec17-2026": {
+    "media": "Brussels Signal",
+    "auteur": "Carl Deconinck",
+    "date": "2026-12-17",
+    "titre": "Belgian PM De Wever opens door to state reform and snap elections",
+    "url": "https://brusselssignal.eu/2026/12/belgian-pm-de-wever-opens-door-to-state-reform-and-snap-elections/",
+    "langue": "en",
+    "type": "presse"
+  },
+  "lavenir-reactions-dec17-2026": {
+    "media": "L’Avenir (Belga)",
+    "date": "2026-12-17",
+    "titre": "Chute du gouvernement : le PS voit dans les élections « la seule issue logique », le MR veut « former un budget le plus rapidement »",
+    "url": "https://www.lavenir.net/actu/belgique/politique/2026/12/17/chute-du-gouvernement-le-ps-voit-dans-les-elections-la-seule-issue-logique-le-mr-veut-former-un-budget-le-plus-rapidement-QXI4KDDMJFHH7C5KAKL73LWIBE/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "bt-bouchez-dec17-2026": {
+    "media": "The Brussels Times (Belga)",
+    "date": "2026-12-17",
+    "titre": "MR’s Bouchez still believes in a budget compromise",
+    "url": "https://www.brusselstimes.com/belgium/2455689/mrs-bouchez-still-believes-in-a-budget-compromise",
+    "langue": "en",
+    "type": "presse"
+  },
+  "lalibre-direct-dec17-2026": {
+    "media": "La Libre (direct)",
+    "date": "2026-12-17",
+    "titre": "Pour Vooruit, « Le Premier ministre a décidé de franchir le pas vers des élections », mais MR et Engagés continuent à y croire",
+    "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/17/direct-vers-de-nouvelles-elections-bart-de-wever-va-prendre-la-parole-a-la-chambre-pour-la-premiere-fois-depuis-sa-demission-FT5GU3FUYBH5ZNQAJN26E72KZY/",
+    "langue": "fr",
+    "type": "presse",
+    "note": "La réaction de Vooruit n’est connue que par le titre du direct."
+  },
+  "rtbf-calendrier-dec17-2026": {
+    "media": "RTBF",
+    "auteur": "Jean-François Noulet",
+    "date": "2026-12-17",
+    "titre": "Bart De Wever ouvre la voie à de nouvelles élections : quand pourraient-elles être organisées ?",
+    "url": "https://www.rtbf.be/article/bart-de-wever-ouvre-la-voie-a-de-nouvelles-elections-quand-pourraient-elles-etre-organisees-11831815",
+    "langue": "fr",
+    "type": "analyse",
+    "note": "Date de publication déduite de la page, qui ne l’affiche pas."
+  },
+  "rtbf-pas-si-sur-dec17-2026": {
+    "media": "RTBF",
+    "auteur": "Emmanuel Duvivier et Maxime Maillet",
+    "date": "2026-12-17",
+    "titre": "De nouvelles élections ? Pas si sûr...",
+    "url": "https://rtbf.be/article/de-nouvelles-elections-pas-si-sur-11832075",
+    "langue": "fr",
+    "type": "analyse",
+    "note": "Date de publication déduite de la page, qui ne l’affiche pas."
+  },
+  "bx1-analyse-dec17-2026": {
+    "media": "BX1",
+    "auteur": "Vanessa Lhuillier",
+    "date": "2026-12-17",
+    "titre": "Chute de l’Arizona : « Bart De Wever est aujourd’hui dans une situation pire qu’au début des négociations »",
+    "url": "https://bx1.be/categories/news/chute-de-larizona-bart-de-wever-est-aujourdhui-dans-une-situation-pire-quau-debut-des-negociations/",
+    "langue": "fr",
+    "type": "analyse"
+  },
+  "bx1-douziemes-dec17-2026": {
+    "media": "BX1 (Belga)",
+    "auteur": "Julien Cambier",
+    "date": "2026-12-17",
+    "titre": "La Chambre adopte la première tranche de douzièmes provisoires pour 2027",
+    "url": "https://bx1.be/categories/politique/la-chambre-adopte-la-premiere-tranche-de-douziemes-provisoires-pour-2027/",
+    "langue": "fr",
+    "type": "presse"
+  },
+  "pm-sondage-nov27-2026": {
+    "media": "Paris Match Belgique (Belga)",
+    "date": "2026-11-27",
+    "titre": "Crise gouvernementale : le Vlaams Belang gagnant en Flandre si les élections avaient lieu aujourd’hui",
+    "url": "https://www.parismatch.be/actualites/politique/2026/11/27/crise-gouvernementale-le-vlaams-belang-gagnant-en-flandre-si-les-elections-avaient-lieu-aujourdhui-NLC3VC3JN5EZHL3P7VUPRQZO4A/",
+    "langue": "fr",
+    "type": "presse",
+    "note": "Sondage éclair HLN-VTM, environ mille personnes interrogées en Flandre ; institut non précisé."
+  },
+  "rtbf-bouchez-video-dec14-2026": {
+    "media": "RTBF (Belga)",
+    "date": "2026-12-14",
+    "titre": "Chute du gouvernement : après Bart De Wever, Georges-Louis Bouchez s’explique dans une vidéo",
+    "url": "https://www.rtbf.be/article/chute-du-gouvernement-apres-bart-de-wever-georges-louis-bouchez-s-explique-dans-une-video-11830068",
+    "langue": "fr",
+    "type": "presse"
   }
 }

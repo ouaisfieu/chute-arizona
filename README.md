@@ -1,6 +1,6 @@
 # La chute de l’Arizona
 
-Site statique encyclopédique, en français, sur la chute du gouvernement fédéral belge De Wever, dit « Arizona » (N-VA, MR, Les Engagés, Vooruit, CD&V). Les faits couverts vont des élections du 9 juin 2024 à la démission acceptée par le roi le 12 décembre 2026.
+Site statique encyclopédique, en français, sur la chute du gouvernement fédéral belge De Wever, dit « Arizona » (N-VA, MR, Les Engagés, Vooruit, CD&V). Les faits couverts vont des élections du 9 juin 2024 au 18 décembre 2026, une semaine après la démission acceptée par le roi le 12 décembre.
 
 Chaque affirmation renvoie par une note numérotée à une source publique. Les points incertains ou contradictoires portent la mention « à vérifier ».
 
